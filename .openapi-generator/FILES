@@ -1687,6 +1687,7 @@ docs/FieldEEzsigntemplatesignatureType.md
 docs/FieldEEzsigntemplatesignaturepaymentdetailTaxable.md
 docs/FieldEEzsigntemplatesignerMapping.md
 docs/FieldEEzsigntemplatesignerRole.md
+docs/FieldEGlaccountContainertype.md
 docs/FieldEInscriptionRemunerationinscriptorsellertype.md
 docs/FieldEInscriptionRemunerationreferencetype.md
 docs/FieldEInscriptionRemunerationtotaltype.md
@@ -4493,6 +4494,7 @@ src/main/kotlin/eZmaxApi/models/FieldEEzsigntemplatesignatureType.kt
 src/main/kotlin/eZmaxApi/models/FieldEEzsigntemplatesignaturepaymentdetailTaxable.kt
 src/main/kotlin/eZmaxApi/models/FieldEEzsigntemplatesignerMapping.kt
 src/main/kotlin/eZmaxApi/models/FieldEEzsigntemplatesignerRole.kt
+src/main/kotlin/eZmaxApi/models/FieldEGlaccountContainertype.kt
 src/main/kotlin/eZmaxApi/models/FieldEInscriptionRemunerationinscriptorsellertype.kt
 src/main/kotlin/eZmaxApi/models/FieldEInscriptionRemunerationreferencetype.kt
 src/main/kotlin/eZmaxApi/models/FieldEInscriptionRemunerationtotaltype.kt

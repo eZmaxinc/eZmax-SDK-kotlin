@@ -23,6 +23,7 @@
 
 package eZmaxApi.models
 
+import eZmaxApi.models.FieldEGlaccountContainertype
 
 import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
@@ -33,6 +34,7 @@ import com.squareup.moshi.JsonClass
  * @param pkiGlaccountID The unique ID of the Glaccount
  * @param iGlaccountCode The Code of the Glaccount
  * @param sGlaccountDescriptionX The Description for the Glaccount in the language of the requester
+ * @param eGlaccountContainertype
  * @param bGlaccountIsactive Whether the Glaccount is active or not
  */
 
@@ -50,6 +52,9 @@ data class GlaccountAutocompleteElementResponse (
     /* The Description for the Glaccount in the language of the requester */
     @Json(name = "sGlaccountDescriptionX")
     val sGlaccountDescriptionX: kotlin.String,
+
+    @Json(name = "eGlaccountContainertype")
+    val eGlaccountContainertype: FieldEGlaccountContainertype,
 
     /* Whether the Glaccount is active or not */
     @Json(name = "bGlaccountIsactive")
