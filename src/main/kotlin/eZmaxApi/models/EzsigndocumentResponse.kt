@@ -45,6 +45,8 @@ import com.squareup.moshi.JsonClass
  * @param iEzsigndocumentEzsignsignatureattachmenttotal The number of Ezsigndocumentattachment total
  * @param iEzsigndocumentEzsigndiscussiontotal The total number of Ezsigndiscussions
  * @param fkiEzsignfoldersignerassociationIDDeclinedtosign The unique ID of the Ezsignfoldersignerassociation
+ * @param fkiEzsigntemplateID The unique ID of the Ezsigntemplate
+ * @param sEzsigntemplateDescription The description of the Ezsigntemplate
  * @param dtEzsignformCompleted The date and time at which the Ezsignform has been completed.
  * @param fkiLanguageID The unique ID of the Language.  Valid values:  |Value|Description| |-|-| |1|French| |2|English|
  * @param dtEzsigndocumentFirstsend The date and time when the Ezsigndocument was first sent.
@@ -112,6 +114,14 @@ data class EzsigndocumentResponse (
     /* The unique ID of the Ezsignfoldersignerassociation */
     @Json(name = "fkiEzsignfoldersignerassociationIDDeclinedtosign")
     val fkiEzsignfoldersignerassociationIDDeclinedtosign: kotlin.Int? = null,
+
+    /* The unique ID of the Ezsigntemplate */
+    @Json(name = "fkiEzsigntemplateID")
+    val fkiEzsigntemplateID: kotlin.Int? = null,
+
+    /* The description of the Ezsigntemplate */
+    @Json(name = "sEzsigntemplateDescription")
+    val sEzsigntemplateDescription: kotlin.String? = null,
 
     /* The date and time at which the Ezsignform has been completed. */
     @Json(name = "dtEzsignformCompleted")

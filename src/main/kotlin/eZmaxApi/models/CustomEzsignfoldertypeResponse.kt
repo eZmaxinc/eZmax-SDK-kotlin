@@ -23,6 +23,7 @@
 
 package eZmaxApi.models
 
+import eZmaxApi.models.FieldEEzsignfoldertypeDisposal
 import eZmaxApi.models.FieldEEzsignfoldertypeDocumentmerge
 
 import com.squareup.moshi.Json
@@ -49,6 +50,7 @@ import com.squareup.moshi.JsonClass
  * @param iEzsignfoldertypeFontsizeannotation Font size for annotations
  * @param iEzsignfoldertypeFontsizeformfield Font size for form fields
  * @param eEzsignfoldertypeDocumentmerge
+ * @param eEzsignfoldertypeDisposal
  */
 
 
@@ -123,7 +125,10 @@ data class CustomEzsignfoldertypeResponse (
     val iEzsignfoldertypeFontsizeformfield: kotlin.Int? = null,
 
     @Json(name = "eEzsignfoldertypeDocumentmerge")
-    val eEzsignfoldertypeDocumentmerge: FieldEEzsignfoldertypeDocumentmerge? = FieldEEzsignfoldertypeDocumentmerge.No
+    val eEzsignfoldertypeDocumentmerge: FieldEEzsignfoldertypeDocumentmerge? = FieldEEzsignfoldertypeDocumentmerge.No,
+
+    @Json(name = "eEzsignfoldertypeDisposal")
+    val eEzsignfoldertypeDisposal: FieldEEzsignfoldertypeDisposal? = null
 
 ) {
 

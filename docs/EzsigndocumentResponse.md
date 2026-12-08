@@ -17,6 +17,8 @@
 | **iEzsigndocumentEzsignsignatureattachmenttotal** | **kotlin.Int** | The number of Ezsigndocumentattachment total |  |
 | **iEzsigndocumentEzsigndiscussiontotal** | **kotlin.Int** | The total number of Ezsigndiscussions |  |
 | **fkiEzsignfoldersignerassociationIDDeclinedtosign** | **kotlin.Int** | The unique ID of the Ezsignfoldersignerassociation |  [optional] |
+| **fkiEzsigntemplateID** | **kotlin.Int** | The unique ID of the Ezsigntemplate |  [optional] |
+| **sEzsigntemplateDescription** | **kotlin.String** | The description of the Ezsigntemplate |  [optional] |
 | **dtEzsignformCompleted** | **kotlin.String** | The date and time at which the Ezsignform has been completed. |  [optional] |
 | **fkiLanguageID** | **kotlin.Int** | The unique ID of the Language.  Valid values:  |Value|Description| |-|-| |1|French| |2|English| |  [optional] |
 | **dtEzsigndocumentFirstsend** | **kotlin.String** | The date and time when the Ezsigndocument was first sent. |  [optional] |

@@ -35,6 +35,8 @@ import com.squareup.moshi.JsonClass
  * @param fkiEzsignbulksendID The unique ID of the Ezsignbulksend
  * @param sEzsignbulksendsignermappingDescription The description of the Ezsignbulksendsignermapping
  * @param fkiUserID The unique ID of the User
+ * @param sUserLastname The last name of the user
+ * @param sUserFirstname The first name of the user
  * @param eEzsignbulksendsignermappingRole
  */
 
@@ -56,6 +58,14 @@ data class EzsignbulksendsignermappingResponseCompoundV3 (
     /* The unique ID of the User */
     @Json(name = "fkiUserID")
     val fkiUserID: kotlin.Int? = null,
+
+    /* The last name of the user */
+    @Json(name = "sUserLastname")
+    val sUserLastname: kotlin.String? = null,
+
+    /* The first name of the user */
+    @Json(name = "sUserFirstname")
+    val sUserFirstname: kotlin.String? = null,
 
     @Json(name = "eEzsignbulksendsignermappingRole")
     val eEzsignbulksendsignermappingRole: FieldEEzsignbulksendsignermappingRole? = null
